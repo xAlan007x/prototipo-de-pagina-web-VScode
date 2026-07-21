@@ -1,0 +1,17 @@
+body, html { 
+font-family: Arial, Helvetica, sans-serif;
+height: 100%;
+width: 100%;
+display: flex;
+justify-content: center;
+align-items: center;
+background: url(fondo.jpg) center center;
+background-size: cover;
+}
+.contenedor { 
+text-align: center;
+padding: 30px;
+background-color: #FFFBE6;
+border-radius: 15px; color: #333;
+box-shadow: 0 6px 10px rgba(0, 0, 0, 0.1);
+}
